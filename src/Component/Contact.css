@@ -1,0 +1,235 @@
+/* Shares fonts and .container with HeaderHero.css */
+
+.contact-section {
+  background: linear-gradient(180deg, #f3f5f0 0%, #f7f8f5 100%);
+  color: #1f2821;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 5.5rem 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+@media (min-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 3.5rem;
+  }
+}
+
+/* ---------- Left column ---------- */
+
+.contact-info {
+  max-width: 470px;
+  padding-top: 0.5rem;
+}
+
+.contact-section .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.contact-section .eyebrow-line {
+  width: 28px;
+  height: 1px;
+  background-color: #465447;
+}
+
+.contact-section .eyebrow-text {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  color: #2f3a30;
+  text-transform: uppercase;
+}
+
+.contact-section .section-heading {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.15rem;
+  max-width: 400px;
+}
+
+@media (min-width: 1024px) {
+  .contact-section .section-heading {
+    font-size: 40px;
+  }
+}
+
+.contact-text {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #5b665d;
+  margin-bottom: 1.6rem;
+}
+
+.contact-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-card {
+  background-color: #ffffff;
+  border: 1px solid #c9d4c4;
+  border-radius: 14px;
+  padding: 0.85rem 1.1rem;
+}
+
+.contact-card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.3rem;
+}
+
+.contact-card-icon {
+  display: flex;
+  color: #4f664c;
+}
+
+.contact-card-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #1f2821;
+}
+
+.contact-card-text {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #5b665d;
+  padding-left: 1.4rem;
+}
+
+.contact-card-link {
+  display: block;
+  text-decoration: none;
+  color: #4f664c;
+}
+
+.contact-card-link:hover {
+  color: #1f2821;
+}
+
+/* ---------- Form card ---------- */
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  background-color: #ffffff;
+  border: 1px solid #c9d4c4;
+  border-radius: 22px;
+  padding: 1.6rem 1.6rem 1.8rem;
+  box-shadow: 0 20px 44px rgba(28, 36, 30, 0.08);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+}
+
+@media (min-width: 640px) {
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #1f2821;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  font-family: inherit;
+  font-size: 14px;
+  color: #1f2821;
+  background-color: #fbfcfa;
+  border: 1px solid #c9d4c4;
+  border-radius: 9999px;
+  padding: 0 1rem;
+  height: 42px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form textarea {
+  height: auto;
+  min-height: 108px;
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+  font-size: 13px;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+.contact-form select {
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  padding-right: 2.5rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24'%3E%3Cpath fill='%231f2821' d='M6 9l6 6 6-6z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #8b958c;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: #4f664c;
+  box-shadow: 0 0 0 3px rgba(194, 209, 187, 0.45);
+}
+
+.form-submit {
+  margin-top: 0.4rem;
+  height: 44px;
+  border: none;
+  border-radius: 9999px;
+  background-color: #c2d1bb;
+  color: #1f2821;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 10px 22px rgba(173, 192, 165, 0.4);
+  transition: background-color 0.2s ease;
+}
+
+.form-submit:hover {
+  background-color: #b4c6ac;
+}
+
+.form-success {
+  font-size: 12.5px;
+  color: #4f664c;
+  text-align: center;
+}
